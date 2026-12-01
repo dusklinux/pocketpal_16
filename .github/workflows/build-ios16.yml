@@ -2,10 +2,10 @@ name: Build PocketPal 16 IPA
 
 on:
   schedule:
-    # Off-peak non-zero-minute primary weekly slot (Wednesday 11:37 UTC).
-    - cron: '37 11 * * 3'
-    # Automatic fallback slot (Friday 19:23 UTC); exits in ~15s on Linux if a release tag is < 4 days old.
-    - cron: '23 19 * * 5'
+    # Off-peak weekly primary slot (Wednesday 05:30 UTC).
+    - cron: '30 5 * * 3'
+    # Automatic fallback slot (Friday 05:23 UTC); exits in ~15s on Linux if a release tag is < 4 days old.
+    - cron: '23 5 * * 5'
   workflow_dispatch:
     inputs:
       publish_release:
